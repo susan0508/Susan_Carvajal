@@ -1,0 +1,20 @@
+mkdir especificaciones_so
+cd especificaciones_so
+
+touch comandos_base.md
+nano comandos_base.md.
+# Guía de Trabajo en Consola
+## Rutas y Subcarpetas
+Organización jerárquica de archivos desde la línea de comandos.
+
+touch normas_seguridad.md
+nano normas_seguridad.md
+# Normativa de Integridad
+## Bloqueo de Modificaciones
+Archivo protegido para evitar cambios no intencionales del propietario.
+
+ls -la
+chmod u+x comandos_base.md
+chamod u-w normas_seguridad.md
+ls -la
+cd ..
